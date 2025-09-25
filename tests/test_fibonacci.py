@@ -7,3 +7,7 @@ def test_fib_zero():
 
 def test_fib_one():
     assert fibonacci(1) == 1
+
+
+def test_fib_two():
+    assert fibonacci(2) == 1
